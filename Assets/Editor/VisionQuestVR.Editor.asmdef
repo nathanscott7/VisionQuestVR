@@ -1,0 +1,20 @@
+{
+    "name": "VisionQuestVR.Editor",
+    "rootNamespace": "VisionQuestVR.Editor",
+    "references": [
+        "VisionQuestVR",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.XR.Interaction.Toolkit"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

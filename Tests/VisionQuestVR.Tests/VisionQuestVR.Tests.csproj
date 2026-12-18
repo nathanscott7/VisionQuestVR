@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Assets\Scripts\Core\VisionModels.cs" Link="Core\VisionModels.cs" />
+    <Compile Include="..\..\Assets\Scripts\Core\VisionClinicalMath.cs" Link="Core\VisionClinicalMath.cs" />
+    <Compile Include="..\..\Assets\Scripts\Data\ClinicianPresetLibrary.cs" Link="Data\ClinicianPresetLibrary.cs" />
+  </ItemGroup>
+</Project>
